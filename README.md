@@ -1,6 +1,6 @@
 # Contrôle non destructif par ultrasons mono et multi-éléments
 
-> Groupe Projet n°13 – BUT Mesures Physiques, IUT de Bordeaux – juin 2026
+> Groupe Projet n°13 – BUT2 Mesures Physiques, IUT de Bordeaux – juin 2026
 > Tuteur : Mathieu Renier
 
 Création d'une séance de travaux pratiques (TP) sur le **contrôle non destructif (CND) par ultrasons**, destinée aux étudiants du DU CND : de la sonde mono-élément à l'imagerie par **sonde multi-éléments** (*phased array*) avec l'appareil **Olympus Omniscan SX**. Le projet comprend aussi la fabrication de nouvelles pièces d'étude contenant des défauts artificiels.
